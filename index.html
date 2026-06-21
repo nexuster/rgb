@@ -3,21 +3,33 @@
     <head>
         <title>jayl's RGB visualizer</title>
         <link href="style.css" rel="stylesheet"/>
+        <link rel="icon" type="image/x-icon" href="icon.png"/>
     </head>
     <body>
         <div id="top">
             <div class="vbox">
                 <div id="colorSelector"
                     class="hbox">
-                    <label>red:</label>
-                    <input id="r" class="color"/>
-                    <label>green:</label>
-                    <input id="g" class="color"/>
-                    <label>blue:</label>
-                    <input id="b" class="color"/>
+                    <label>red: </label>
+                    <input id="r" class="color"
+                        value="0"/>
+                    <label>green: </label>
+                    <input id="g" class="color"
+                        value="0"/>
+                    <label>blue: </label>
+                    <input id="b" class="color"
+                        value="0"/>
+                    <input type="color" id="colorPicker"/>
                 </div>
-                <button id="update">update color</button>
+                <button id="update">update visual</button>
             </div>
+        </div>
+        <div>
+            <canvas 
+                width="500"
+                height="500"
+                id="visual"
+            ></canvas>
         </div>
         <script src="app.js"></script>
     </body>
